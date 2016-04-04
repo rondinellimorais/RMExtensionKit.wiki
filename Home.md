@@ -1,2 +1,1 @@
-`bash`
-mkdir -p resources/www sources/Core/Connection sources/Core/Controler sources/Config sources/Data sources/Model/Enum sources/Model/Extension sources/View/Views sources/View/Cells sources/View/ViewControllers Frameworks/ interfaces
+`mkdir -p resources/www sources/Core/Connection sources/Core/Controler sources/Config sources/Data sources/Model/Enum sources/Model/Extension sources/View/Views sources/View/Cells sources/View/ViewControllers Frameworks/ interfaces`
